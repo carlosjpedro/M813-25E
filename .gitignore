@@ -1,0 +1,87 @@
+# --- OS-specific ---
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.Icon?
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux / Unix editor swaps and temp files
+*~
+.*.swp
+.*.swo
+.nfs*
+
+# --- IDEs / Editors ---
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# VS Code
+.vscode/
+
+# Cursor
+.cursor/
+.cursorignore
+
+# --- Java / Maven ---
+target/
+!.mvn/wrapper/maven-wrapper.jar
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# Maven build logs/reports
+target/surefire-reports/
+target/failsafe-reports/
+target/site/
+target/*.log
+
+# --- Logs / Temp ---
+logs/
+*.log
+*.tmp
+tmp/
+temp/
+
+# --- Coverage ---
+jacoco.exec
+target/jacoco.exec
+target/site/jacoco/
+
+# --- Databases ---
+# SQLite (production)
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+
+# H2 (dev/test)
+*.h2.db
+*.mv.db
+
+# --- Misc ---
+# OS or tooling archives
+*.tar
+*.gz
+*.zip
+*.7z
+
+# Local env/config (add only if you keep secrets locally)
+#.env
+#.env.*
